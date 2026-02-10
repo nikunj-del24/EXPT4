@@ -37,3 +37,6 @@ a={"d":32,"b":42,"c":56,"c":42}
 n=input("enter the variable")
 print(a.get(n,variable not found))
 On giving input d we 32
+
+CONCLUSION-
+Implementation of various functions in a dictionary.
